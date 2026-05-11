@@ -11,6 +11,7 @@ CREATE TABLE utilisateurs (
   taille INT NOT NULL COMMENT 'cm',
   poids DECIMAL(5,2) NOT NULL COMMENT 'kg',
   imc DECIMAL(5,2),
+  option_gold BOOLEAN DEFAULT FALSE,
   solde DECIMAL(10,2) DEFAULT 0,
 
   date_inscription TIMESTAMP DEFAULT CURRENT_TIMESTAMP,

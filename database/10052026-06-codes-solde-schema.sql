@@ -5,8 +5,10 @@ CREATE TABLE codes_solde (
   montant DECIMAL(10,2) NOT NULL,
 
   utilisateur_id INT NULL,
+  est_utilise TINYINT(1) NOT NULL DEFAULT 0,
   date_creation TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-  date_utilisation TIMESTAMP NULL,
+  date_utilisation TIMESTAMP NULL DEFAULT NULL,
+  date_expiration TIMESTAMP NULL DEFAULT NULL,
 
   FOREIGN KEY (utilisateur_id) REFERENCES utilisateurs(id) ON DELETE SET NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
