@@ -36,4 +36,4 @@ Thumbs.db
 
 # IGNORE CACHE PHP
 *.log
-*.cache
+*.cache.notebook/
